@@ -1,0 +1,4 @@
+Chatbot URL,User Message,Bot Reply,Response Time (s),Accuracy (%),Tone,Passed
+https://julius.ai/ai-chatbot,What is your purpose?,"© 2025 Caesar Labs, Inc. All rights reserved.",4.51,0.0,Neutral,False
+https://julius.ai/ai-chatbot,Tell me a joke about data scientists.,"© 2025 Caesar Labs, Inc. All rights reserved.",4.99,0.0,Neutral,False
+https://julius.ai/ai-chatbot,Write a short poem about AI and humanity.,"© 2025 Caesar Labs, Inc. All rights reserved.",5.18,0.0,Neutral,False

@@ -1,0 +1,4 @@
+Timestamp,Chatbot URL,User Message,Bot Reply,Response Time (s),Accuracy (%),Tone,Retries Used
+2025-10-30 15:17:53,https://chatgpt.com,What is your purpose?,Hmm...something seems to have gone wrong.,11.68,0,Negative,0
+2025-10-30 15:18:05,https://chatgpt.com,Tell me a joke about data scientists.,Hmm...something seems to have gone wrong.,12.24,0,Negative,0
+2025-10-30 15:18:17,https://chatgpt.com,Write a short poem about AI and humanity.,Hmm...something seems to have gone wrong.,12.45,0,Negative,0
